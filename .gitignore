@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.joblib
+node_modules/
+dist/
+.pytest_cache/
+backend/tenant_models/
+backend/churn_model*.joblib
+backend/*.db

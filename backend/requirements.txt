@@ -1,0 +1,7 @@
+Flask>=3,<4
+flask-cors>=4,<6
+itsdangerous>=2.1
+pytest>=8
+gunicorn>=22
+
+scikit-learn>=1.6,<2

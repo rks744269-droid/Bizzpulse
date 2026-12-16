@@ -1,0 +1,5 @@
+.env
+*.db*
+tenant_models/
+__pycache__/
+.venv/
